@@ -1,6 +1,6 @@
 module github.com/Mongey/terraform-provider-kafka
 
-go 1.25.8
+go 1.26.0
 
 require (
 	github.com/IBM/sarama v1.46.3
@@ -12,7 +12,7 @@ require (
 	github.com/hashicorp/terraform-plugin-sdk/v2 v2.38.2
 	github.com/xdg/scram v1.0.5
 	golang.org/x/net v0.52.0
-	golang.org/x/oauth2 v0.35.0
+	golang.org/x/oauth2 v0.37.0
 )
 
 require (
